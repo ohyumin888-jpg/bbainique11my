@@ -1,0 +1,344 @@
+/* 필기체: Cafe24Dongdong */
+@font-face {
+  font-family: 'Cafe24Dongdong';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Cafe24Dongdong.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* 고딕체: Leferi Point Type Black */
+@font-face {
+    font-family: 'Gothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/LeferiPoint-WhiteA.woff') format('woff');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gothic';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/LeferiPoint-BlackA.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+
+/* 둥근체: 티머니 둥근바람 Regular */
+@font-face {
+    font-family: 'Rounded';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-07@1.0/TmoneyRoundWindRegular.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rounded';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-07@1.0/TmoneyRoundWindExtraBold.woff') format('woff');
+    font-weight: 800;
+    font-display: swap;
+}
+
+/* 힘찬체: CookieRun Bold */
+@font-face {
+    font-family: 'Strong';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/CookieRun-Regular.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Strong';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/CookieRunOTF-Bold00.woff') format('woff');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Strong';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/CookieRunOTF-Black00.woff') format('woff');
+    font-weight: 900;
+    font-display: swap;
+}
+
+/* 사랑체: 배찌체 */
+@font-face {
+    font-family: 'Love';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/Bazzi.woff') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+/* 흘림체(한글): 비비트리 손글씨체*/
+@font-face {
+  font-family: 'BBTreeC_B';
+  src: url('https://ohyumin888-jpg.github.io/font-test/BBTreeCB.woff2') format('woff2'),
+       url('https://ohyumin888-jpg.github.io/font-test/BBTreeCB.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+
+
+/* 자수 글씨 */
+#nameText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  text-align: center;
+  line-height: 1.2;
+  font-weight: bold;
+  color: #dd227a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background-color: #fdf8f3;
+  text-align: center;
+  padding: 30px;
+}
+
+/* 옵션 영역 두 줄 정렬 */
+.options-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 16px 0;
+}
+.option-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.option-row label {
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+
+.preview-wrapper {
+  width: 330px; /* 전체 15cm */
+  height: 60px;
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  margin: 20px auto;
+}
+
+/* 바깥 삼각형 */
+.ring-triangle-outer {
+  position: relative;
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 60px solid #8B5E3C;
+  transform: rotate(-90deg);
+clip-path: polygon(50% 5%, 5% 95%, 95% 95%); /* 모서리 살짝 둥글게 */
+border-radius: 10px;
+}
+
+/* 안쪽 삼각형 (배경색으로 덮기) */
+.ring-triangle-inner {
+  position: absolute;
+  top: 6px;
+  left: -24px;
+  width: 0;
+  height: 0;
+  border-left: 24px solid transparent;
+  border-right: 24px solid transparent;
+  border-bottom: 48px solid #fdf8f3; /* 배경색과 동일하게 */
+clip-path: polygon(50% 10%, 10% 90%, 90% 90%);
+border-radius: 10px;
+}
+
+
+
+
+/* 자수 사각형 안쪽 점 */
+.center-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: #5a3c1e; /* 진한 갈색 */
+  border-radius: 50%;
+  left: 20px; /* 사각형 안쪽 위치 조절 */
+  top: 26px;
+}
+
+
+/* 네임텍 본체 */
+.tag-body {
+  width: 242px; /* 약 11cm */
+  height: 60px;
+  background-color: #f7f9f0;
+  border: 2px solid #333;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+
+#limitStatus {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.limit-ok { color: #2e7d32; }       /* 초록: OK */
+.limit-warn { color: #c62828; }     /* 빨강: 처리불가 */
+
+/* 고리 위치 안정화 */
+.ring-horizontal {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.row-top, .row-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* 모바일 전용 스타일 */
+@media screen and (max-width: 768px) {
+  /* 옵션을 두 줄로 정렬 */
+  .row-top, .row-bottom {
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  
+    /* row-bottom은 가로 배치 강제 */
+  .row-bottom {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100vw; /* ← 부모 너비를 넓게 확보 */
+    max-width: 120%;
+    transform: translateX(-8vw); /* ← 왼쪽으로 4vw 이동 */
+
+  }
+
+
+  .preview-wrapper {
+    width: 70vw;
+    height: 9vw;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;   /* 중앙 정렬 */
+    align-items: center;
+    transform: translate(-8vw,4vw); /* ← 전체를 왼쪽으로 2vw 이동 */
+  }
+
+  .tag-body {
+    display: flex;
+    align-items: center;      /* 세로 중앙 */
+    justify-content: center;  /* 가로 중앙 */
+    position: relative;
+    width: 55vw;              /* 모바일 크기 */
+    height: 9vw;
+  }
+
+
+  #nameText {
+    position: static !important;   /* absolute 제거 */
+    top: auto !important;          /* PC용 top 무효화 */
+    transform: translateX(-2%) !important; /* ← 왼쪽으로 2% 이동 */
+    /* PC용 transform 무효화 */
+    font-size: 7vw !important;     /* 반응형 크기 */
+    line-height: 1.2 !important;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+
+
+  /* 폰트 패밀리 매핑 */
+  #nameText.font-gothic  { top: 45%; !important; }
+  #nameText.font-rounded { top: 55%; !important; }
+  #nameText.font-strong  { top: 50%; }
+  #nameText.font-love    { top: 52%; }
+  #nameText.font-cursive { top: 50%; }
+  #nameText.font-hand    { top: 50%; }
+
+
+  .ring-group {
+    width: 8vw;
+    height: 9vw;
+    display: flex;
+    justify-content: center;   /* 고리 중앙 */
+    align-items: center;
+    position: relative;
+  }
+
+  /* 서체 선택과 문구 입력창 너비 조절 */
+  #fontStyle {
+    width: 22vw;
+    font-size: 3.5vw;
+    padding: 0.5vw 1vw;
+  }
+  #nameInput {
+    width: 30vw;
+    font-size: 3.5vw;
+    padding: 0.5vw 1vw;
+  }
+
+/* 모바일용 고리 위치 */
+  .ring-triangle-outer {
+    position: absolute; 
+    top: 4.4vw;
+    left: 8.2vw;
+    border-left: 4vw solid transparent;
+    border-right: 4vw solid transparent;
+    border-bottom: 8vw solid #8B5E3C;
+    transform: rotate(-90deg);
+  }
+  .ring-triangle-inner {
+    position: absolute;
+    top: 1.2vw;
+    left: -3.1vw;
+    border-left: 3.2vw solid transparent;
+    border-right: 3.2vw solid transparent;
+    border-bottom: 6.4vw solid #fdf8f3;
+  }
+  .center-dot {
+    width: 2vw;
+    height: 2vw;
+    top: 13px;
+    left: 8px;
+  }
+
+  /* 모바일에서만 제목 두 줄로 */
+  .title-line {
+    display: block;         /* 각 span을 줄바꿈 */
+    font-size: 8vw;         /* 모바일에 맞게 크기 조절 */
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  .title-line:first-child {
+    margin-bottom: 4px;     /* 첫 줄과 둘째 줄 간격 */
+  }
+}
+
+

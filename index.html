@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.cdnfonts.com/css/rommantis" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>자수네임텍 색상 미리보기</title>
+</head>
+<body>
+
+<h1>
+  <span class="title-line">자수네임텍</span>
+  <span class="title-line">색상 미리보기</span>
+</h1>
+
+
+<div class="options-wrapper">
+  <div class="option-row row-top">
+    <label>끈색상:</label>
+    <select id="fabricColor">
+      <option value="#F7F8F2">크림</option>
+      <option value="#BF3740">빨강</option>
+      <option value="#E3732A">주황</option>
+      <option value="#EDD034">노랑</option>
+      <option value="#23A9A8">민트</option>
+      <option value="#99B7F0">하늘</option>
+      <option value="#2F3FC2">파랑</option>
+      <option value="#947AD1">보라</option>
+      <option value="#E8A4DB">핑크</option>
+      <option value="#CF6D9A">핫핑크</option>
+      <option value="#C4B6A3">베이지</option>
+      <option value="#524034">갈색</option>
+      <option value="#0F0F0F">검정</option>
+    </select>
+
+    <label> 실색상:</label>
+    <select id="threadColor"></select>
+  </div>
+
+  <div class="option-row row-bottom">
+    <label> 서체:</label>
+    <select id="fontStyle">
+      <option value="Gothic">고딕체</option>
+      <option value="Rounded">둥근체</option>
+      <option value="Strong">힘찬체</option>
+      <option value="Cafe24Dongdong">필기체</option>
+      <option value="Love">사랑체</option>
+      <option value="Cursive">흘림체</option>
+    </select>
+
+    <label> 문구:</label>
+    <input type="text" id="nameInput" placeholder="이름을 입력하세요" />
+  </div>
+</div>
+
+<div id="limitStatus" class="limit-ok">입력 가능합니다</div>
+
+<div class="preview-wrapper">
+  <div class="ring-horizontal">
+    <div class="ring-triangle-outer">
+      <div class="ring-triangle-inner"></div>
+    </div>
+    <div class="ring-connector"></div>
+  </div>
+  <div class="tag-body">
+    <span id="nameText" class="font-cursive">베이니크</span>
+    <div class="center-dot"></div>
+  </div>
+</div>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
